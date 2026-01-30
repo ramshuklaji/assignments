@@ -1,0 +1,32 @@
+Arithmetic Operators in Browsers
+Arithmetic operators in browsers are handled by JavaScript (JS), the primary scripting language executed in web browsers like Chrome, Firefox, or Safari. The JS engine (e.g., V8 in Chrome or SpiderMonkey in Firefox) processes these operations on numeric values. Here's how they work:
+
+Basic Operators:
+
+Addition (+): Adds numbers (e.g., 5 + 3 → 8). Also used for concatenation with strings (see below).
+Subtraction (-): Subtracts (e.g., 10 - 4 → 6).
+Multiplication (*): Multiplies (e.g., 6 * 7 → 42).
+Division (/): Divides (e.g., 20 / 5 → 4).
+Modulus (%): Returns remainder (e.g., 17 % 5 → 2).
+Exponentiation ()**: Raises to power (e.g., 2 ** 3 → 8; ES2016+ feature).
+How It Works Internally:
+
+JS treats numbers as 64-bit floating-point (IEEE 754 double precision), allowing precise calculations for integers and decimals.
+Operations follow operator precedence (e.g., * and / before + and -), and parentheses can override it.
+Example in browser console: Open DevTools (F12), type console.log(5 + 3 * 2); → outputs 11 (multiplication first).
+Evidence: This is defined in the ECMAScript specification (e.g., ES2023), which browsers implement. For instance, MDN Web Docs and the ECMAScript standard confirm these behaviors, ensuring cross-browser consistency.
+
+String Concatenation in Browsers
+Concatenation combines strings (text) in JS, often using the + operator. Browsers handle this via the JS engine, which allocates memory for new strings dynamically.
+
+How It Works:
+
+The + operator concatenates when at least one operand is a string (e.g., "Hello" + " World" → "Hello World").
+If mixing types, JS coerces non-strings to strings (e.g., "Age: " + 25 → "Age: 25").
+For efficiency, modern JS engines (e.g., V8) optimize with string builders to avoid repeated allocations.
+Alternatives: Template literals (backticks) for interpolation (e.g., `Age: ${25}` → "Age: 25") or concat() method (e.g., "Hello".concat(" World")).
+Key Behavior:
+
+Concatenation creates a new string; originals remain unchanged.
+Example in browser: In console, console.log("Hi" + " there!"); → "Hi there!".
+Evidence: Per ECMAScript spec, string concatenation is immutable and type-coercive. Benchmarks (e.g., from JSPerf) show template literals are often faster for complex strings, as they reduce coercion overhead.

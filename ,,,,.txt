@@ -1,0 +1,23 @@
+explain the smallest java script function that can be displayed in browser
+ 
+the smallest java script function that can be use in the in the browser to display the code are 
+
+write the documentataion 
+strace all the looping statements
+complete all assignments
+7 program while
+7 program for do while
+do all math program
+and for functions as well
+
+
+
+
+string{'john'}
+0:"j"
+1:"o"
+2:"h"
+3:"n"
+length:4
+[[prototype]]:string
+[[primitivevalue]]:"john"

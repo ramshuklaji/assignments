@@ -1,0 +1,25 @@
+Definitions
+HTTP (HyperText Transfer Protocol): A standard protocol for transferring data between a web browser and a server over the internet. It was developed in the early 1990s and is the foundation of the World Wide Web.
+HTTPS (HTTP Secure): An extension of HTTP that adds a layer of security through encryption. It was introduced in the mid-1990s to protect data in transit.
+Key Differences
+Security and Encryption:
+
+HTTP sends data in plain text, making it vulnerable to interception (e.g., via man-in-the-middle attacks). Anyone monitoring the network can read usernames, passwords, or other sensitive information.
+HTTPS uses SSL/TLS (Secure Sockets Layer/Transport Layer Security) to encrypt data, ensuring it's scrambled and can only be decrypted by the intended recipient. This protects against eavesdropping and tampering. Evidence: HTTPS is mandated by modern web standards (e.g., Google's push for HTTPS in 2014) and is required for secure sites like banks or e-commerce platforms.
+Ports:
+
+HTTP typically uses port 80.
+HTTPS uses port 443.
+URL Prefix:
+
+HTTP URLs start with "http://".
+HTTPS URLs start with "https://". Browsers often display a padlock icon for HTTPS sites to indicate security.
+Authentication and Trust:
+
+HTTP has no built-in authentication.
+HTTPS relies on digital certificates issued by Certificate Authorities (e.g., Let's Encrypt or VeriSign) to verify the server's identity, preventing spoofing.
+Performance and Adoption:
+
+HTTP is faster due to no encryption overhead, but it's largely obsolete for sensitive data.
+HTTPS is now the default for most websites (over 90% as of 2023, per W3Techs data), driven by SEO benefits (Google favors HTTPS sites) and security needs.
+In summary, HTTPS is essentially HTTP with added security, making it essential for protecting user data online. If you're setting up a website, always use HTTPS.

@@ -1,0 +1,29 @@
+Web Architecture
+Web architecture refers to the overall structure, components, and principles that enable the functioning of the World Wide Web (WWW). It encompasses how data is stored, transmitted, and accessed across the internet, ensuring scalability, security, and interoperability. Key elements include:
+
+Core Components:
+
+Clients (e.g., web browsers): User-facing applications like Chrome or Firefox that request and display web content.
+Servers: Machines hosting websites, handling requests via software like Apache or Nginx.
+Protocols: Standards like HTTP/HTTPS for data transfer, ensuring communication rules.
+Databases and APIs: Back-end systems for storing and retrieving data, often using RESTful APIs for integration.
+Architectural Patterns:
+
+Client-Server Model: The foundation, where clients request resources from servers.
+Three-Tier Architecture: Divides systems into presentation (front-end), application (logic), and data (storage) layers for better organization.
+Microservices: Modern approach where applications are built as small, independent services for flexibility and scalability.
+Evidence of its importance: The WWW's architecture, pioneered by Tim Berners-Lee in 1989, evolved from simple hypertext to complex systems supporting billions of users, as documented in W3C standards and RFCs (e.g., RFC 3986 for URIs).
+
+DNS (Domain Name System)
+DNS, or Domain Name System, is a hierarchical, distributed naming system that translates human-readable domain names (e.g., www.example.com) into numerical IP addresses (e.g., 192.0.2.1) that computers use to locate resources on the internet. It acts like a phone book for the web, enabling easy navigation without memorizing IP addresses.
+
+How It Works:
+
+Resolution Process: When you enter a domain, your device queries DNS servers in a sequence: local resolver → root servers → TLD (Top-Level Domain) servers (e.g., .com) → authoritative servers for the specific domain.
+Caching: Results are cached at various levels (browser, OS, ISP) to speed up future lookups, reducing latency.
+Types of Records: Includes A (IPv4 address), AAAA (IPv6), CNAME (alias), MX (mail exchange), and TXT (text data).
+Key Roles:
+
+Scalability: Handles billions of queries daily via a decentralized network of servers worldwide.
+Security Extensions: DNSSEC adds authentication to prevent spoofing or tampering.
+Evidence: DNS was standardized in the 1980s (RFC 1035) and is managed by ICANN. It's critical for internet functionality, with global traffic monitored by organizations like Verisign, showing over 100 billion DNS queries per day in 2023. Without DNS, users would need to use IP addresses directly, making the web impractical.

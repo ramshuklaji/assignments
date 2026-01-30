@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Control Flow</h1>
+<h2>The switch Statement for Years</h2>
+
+<p id="demo"></p>
+
+<script>
+let yearInfo;
+let date = 2020;  // Hardcoded to 2020
+ 
+switch (date) {
+  case 2020:
+    yearInfo = "2020 (a leap year)";
+    break;
+  case 2021:
+    yearInfo = "2021 (not a leap year)";
+    break;
+  case 2022:
+    yearInfo = "2022 (not a leap year)";
+    break;
+  case 2023:
+    yearInfo = "2023 (not a leap year)";
+    break;
+  default:
+    yearInfo = "An unknown year";
+}
+
+document.getElementById("demo").innerHTML = "The year is " + yearInfo;
+</script>
+
+</body>
+</html>

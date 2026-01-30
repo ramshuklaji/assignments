@@ -1,0 +1,55 @@
+let num = -10;
+if (num > 0) {
+  console.log("Positive number");
+} else {
+  console.log("Negative number");
+}
+ 
+
+number 2 
+let password = "abc123";
+if (password.length >= 8) {
+  console.log("Strong password");
+} else {
+  console.log("Weak password");
+}
+
+number 3
+let temp = 35;
+if (temp > 30) {
+  console.log("It's hot, stay hydrated!");
+} else {
+  console.log("It's cool, enjoy the weather!");
+}
+
+number 4
+let role = "admin";
+if (role === "admin") {
+  console.log("Access granted to admin panel");
+} else {
+  console.log("Access denied");
+}
+
+number 5
+let score = 75;
+if (score >= 50) {
+  console.log("Passed the exam");
+} else {
+  console.log("Failed the exam");
+}
+
+number 6
+let light = "red";
+if (light === "green") {
+  console.log("Go!");
+} else {
+  console.log("Stop!");
+}
+
+number 7
+let age = 65;
+if (age >= 65) {
+  console.log("Senior citizen");
+} else {
+  console.log("Not a senior citizen");
+}

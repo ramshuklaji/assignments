@@ -1,0 +1,13 @@
+Definitions
+ARIA: This is often used as a shorthand acronym for "Accessible Rich Internet Applications," referring to a set of technical specifications that enhance web accessibility for users with disabilities.
+WAI-ARIA: The full name is "Web Accessibility Initiative - Accessible Rich Internet Applications." It's the official W3C (World Wide Web Consortium) specification developed under the Web Accessibility Initiative (WAI) to improve accessibility in web applications.
+Key Differences
+Naming and Context:
+
+ARIA is a common abbreviation for the technology itself, but it doesn't stand alone as a distinct entity—it's part of the broader WAI framework.
+WAI-ARIA explicitly includes "WAI" to denote it's a product of the W3C's Web Accessibility Initiative, which focuses on making the web accessible to people with disabilities (e.g., those using screen readers or assistive technologies).
+Scope and Usage:
+
+Both refer to the same set of attributes and roles (e.g., role="button" or aria-label) used in HTML to describe dynamic web content for assistive technologies. There's no functional difference; ARIA is simply the acronym within WAI-ARIA.
+WAI-ARIA is the formal, complete term used in official documentation, while ARIA is a colloquial shorthand in developer discussions.
+Evidence: The W3C's official specification is titled "Accessible Rich Internet Applications (WAI-ARIA) 1.2" (released in 2019), and it's maintained under the WAI. In practice, terms like "ARIA attributes" are widely used interchangeably, as seen in resources from MDN Web Docs and accessibility guidelines like WCAG 2.1, which reference WAI-ARIA for compliance.
